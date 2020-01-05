@@ -1,1 +1,1 @@
-Welcome to the socommujs wiki!
+# Socommujs
